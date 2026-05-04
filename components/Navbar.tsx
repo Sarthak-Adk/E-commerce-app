@@ -89,7 +89,7 @@ export default function Navbar() {
         </div>
       </section>
 
-      <div className="border-2 border-gray-800"></div>
+      <div className="border-2 border-gray-400"></div>
 
       {/* ================= BOTTOM NAV ================= */}
       <section className="buttom_nav flex gap-6 items-center justify-center mx-22 py-4 relative">
@@ -113,22 +113,27 @@ export default function Navbar() {
         </div>
 
         {/* CATEGORIES */}
-        <div className="flex relative">
-         
-          <button className="flex" onClick={() => toggleMenu("categories")}>
-             <p>Categories</p>
+       <div className="flex relative">
+  <Link href="/categories">Categories</Link>
 
-            <ChevronDown />
-          </button>
+  <button className="flex" onClick={() => toggleMenu("categories")}>
+    <ChevronDown />
+  </button>
 
-          {activeMenu === "categories" && (
-            <div className="absolute top-8 bg-white border shadow-md rounded-md w-40 z-50">
-              <Link href="#" className="block px-4 py-2 hover:bg-gray-100">Men</Link>
-              <Link href="#" className="block px-4 py-2 hover:bg-gray-100">Women</Link>
-              <Link href="#" className="block px-4 py-2 hover:bg-gray-100">Kids</Link>
-            </div>
-          )}
-        </div>
+  {activeMenu === "categories" && (
+    <div className="absolute top-8 bg-white border shadow-md rounded-md w-40 z-50">
+      <Link href="/categories?type=men" className="block px-4 py-2 hover:bg-gray-100">
+        Men
+      </Link>
+      <Link href="/categories?type=women" className="block px-4 py-2 hover:bg-gray-100">
+        Women
+      </Link>
+      <Link href="/categories?type=kids" className="block px-4 py-2 hover:bg-gray-100">
+        Kids
+      </Link>
+    </div>
+  )}
+</div>
 
         {/* SALES */}
         <div className="flex relative">
@@ -200,6 +205,7 @@ export default function Navbar() {
         </div>
 
       </section>
+     
     </nav>
   );
 }

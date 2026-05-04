@@ -46,7 +46,7 @@ function Hero() {
 
   return (
     <>
-    <div className="container flex justify-center px-22 gap-[180px] ">
+    <div className="container flex justify-center mt-5 px-22 gap-[180px] ">
       
       {/* LEFT */}
       <section className="pt-14">
